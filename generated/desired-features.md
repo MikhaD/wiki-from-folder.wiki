@@ -17,7 +17,9 @@
 
 ### PR Repo on changes to wiki
 
-* Option to create pull request to main repo if there are documents that have been created using github's browser interface for creating wiki pages (see [gollum](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#gollum)).
+* Option to create pull request to main repo if there are documents that have been created using github's browser interface for creating wiki pages
+  * See [gollum](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#gollum).
+  * See https://github.com/Andrew-Chen-Wang/github-wiki-action/discussions/65
 
 ### Index files
 
